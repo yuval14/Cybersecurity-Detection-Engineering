@@ -44,57 +44,9 @@ Defenders should distinguish the following evidence categories:
 
 Speed, sophistication, variation, or adaptation do not independently prove AI involvement. Conventional automation and skilled human operators can produce similar behavior.
 
-## Threat Evolution
+## Threat landscape and concealment patterns
 
-### AI as a productivity multiplier
-
-Provider reporting since 2024 has documented state-linked and criminal actors using general-purpose models for reconnaissance, translation, lure development, scripting, debugging, vulnerability research, and operational planning.
-
-### AI inside malware execution
-
-Google Threat Intelligence Group reported malware families and prototypes associated with runtime model interaction, generated commands, dynamic script creation, code modification, and local-model use. Runtime invocation is more probative than AI-like source-code characteristics because it directly links model functionality to the execution chain.
-
-### AI as an operational orchestrator
-
-Anthropic reported disrupting workflows in which coding agents or agentic systems supported substantial portions of intrusion and extortion activity. The important analytic signal is a closed loop:
-
-```text
-observe -> reason -> select tool -> execute -> evaluate result -> adapt
-```
-
-### AI infrastructure as an attack path
-
-AI ecosystems introduce additional trusted components, including model gateways, coding agents, plugins, skills, Model Context Protocol servers, package dependencies, model registries, and CI/CD integrations. An attacker may compromise these components or abuse their existing permissions.
-
-## Concealment Patterns
-
-### Task decomposition
-
-A malicious objective can be split across apparently legitimate requests such as writing a parser, adding encryption, debugging authentication, creating a client, or testing an endpoint. A single-prompt safety decision may not observe the cumulative objective.
-
-### Multi-provider model hopping
-
-Research, code generation, translation, image creation, and orchestration may be distributed across different providers. No provider sees the complete workflow.
-
-### Local and open-weight models
-
-Local inference avoids provider-side monitoring and may process stolen data without immediate external transfer. Defender visibility shifts to model files, runtimes, GPU use, local ports, containers, and process ancestry.
-
-### Living off the AI-enabled environment
-
-A compromised user or host may reuse an approved coding assistant, AI CLI, local model, browser agent, or service identity. The tool is trusted and may already have repository, shell, cloud, or secret access.
-
-### Just-in-time functionality
-
-Model-generated commands, scripts, or source code may be created only after execution begins. The initial sample may not contain the complete operational payload.
-
-### Trusted infrastructure laundering
-
-AI providers, GitHub, Hugging Face, CDNs, Backend-as-a-Service platforms, and cloud services can provide hosting, delivery, relay, command generation, or exfiltration paths that are difficult to block globally.
-
-### Account and API-key pooling
-
-Disposable accounts, pooled API keys, proxy services, and OpenAI-compatible relay layers can distribute use and reduce the effectiveness of account-level enforcement.
+The canonical threat landscape and concealment taxonomy are maintained in [AI Cyber Shield: Covert Use of AI in Offensive Cyber Operations](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield/blob/master/Threat-Landscape/Covert-Use-of-AI-in-Offensive-Cyber-Operations.md). This operational paper retains its evidence model, detection implications and DFIR requirements. Update the threat-landscape source rather than repeating its taxonomy here.
 
 ## Defender Detection Principle
 
