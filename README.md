@@ -1,5 +1,28 @@
 # Cybersecurity Detection Engineering
 
+![Detection Engineering research portal](Images/research-portal.svg)
+
+[Open interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cybersecurity-Detection-Engineering/) · [Responsible use](RESPONSIBLE-USE.md) · [AIDAF](AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/README.md)
+
+## Research at a glance
+
+| Indexed resources | Sigma rule files | Resource families |
+| ---: | ---: | ---: |
+| 66 | 46 | 8 |
+
+| Resource family | Files |
+| --- | ---: |
+| AI detection & assessment | 7 |
+| Case studies | 2 |
+| Correlation & rule guidance | 4 |
+| Governance | 1 |
+| Platform detections | 2 |
+| Sigma rules | 46 |
+| Telemetry confidence | 1 |
+| Threat hunting | 3 |
+
+Counts reflect the file inventory at the portal release, excluding the root README and license. They do not represent tested coverage or production readiness. The explorer supports search, filtering, card and table views, and CSV/JSON metadata export. It attempts to load the current repository inventory and falls back to a bundled snapshot.
+
 ## About
 
 A practical, threat-informed repository for designing, validating, governing, and maintaining cybersecurity detections across their full lifecycle. It brings together detection engineering frameworks, Sigma rules, correlation logic, threat-hunting methodologies, log-source confidence assessment, and AI-enabled approaches for identifying conventional, AI-assisted, agentic, and autonomous adversary activity.
