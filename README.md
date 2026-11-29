@@ -208,3 +208,13 @@ Please:
 ---
 
 **Open, shareable detection logic strengthens collective defense - GPL ensures it stays that way.**
+
+## Related research repositories
+
+- [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
+- [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution)
+- [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling)
+- [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline)
+- [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books)
+
+[Research portfolio - Yuval Sinay](https://github.com/yuval14)
