@@ -45,10 +45,44 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install pysigma PyYAML==6.0.2
+      - run: python -m pip install pysigma==0.11.23 PyYAML==6.0.2
       - run: python scripts/advanced_quality.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: advanced-quality
           path: quality-report.json
+  stp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: detection
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: center-for-threat-informed-defense/summiting-the-pyramid
+          ref: 01037cbd7433f6adae3bb4c7ff3717fcc20ef2b1
+          path: stp
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install official calculator dependencies
+        working-directory: stp/DCC
+        run: python -m pip install -r requirements.txt
+      - name: Run official Detection Coverage Calculator
+        working-directory: stp/DCC
+        run: |
+          mkdir -p ../../results
+          python coveragecalculator.py "../../detection/AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/sigma" --out-prefix ../../results/stp_coverage
+          git rev-parse HEAD > ../../results/upstream-commit.txt
+          git -C ../../detection rev-parse HEAD > ../../results/detection-commit.txt
+          python -m pip freeze > ../../results/dependencies.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stp-coverage
+          path: results/
+          if-no-files-found: error
