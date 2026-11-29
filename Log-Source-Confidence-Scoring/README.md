@@ -1,12 +1,10 @@
 # Confidence Scoring for Log Sources
 
-![Confidence Scoring for Log Sources](./Confidence-Scoring-for-Log-Sources.png)
-
 ## Overview
 
 This entry documents a practical, context-driven method for assessing how much confidence a log source provides for detection engineering. The model is based on six scoring dimensions: fidelity, coverage, context, noise, timeliness, and robustness. Each dimension is scored from 1 to 5, where higher scores indicate stronger confidence that the telemetry can distinguish malicious activity from legitimate use.
 
-The example in the figure compares three sources for detecting PowerShell usage:
+The following example compares three sources for detecting PowerShell usage:
 
 | Log source | Main detection value | Key limitation |
 |---|---|---|
