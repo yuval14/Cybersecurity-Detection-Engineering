@@ -8,14 +8,17 @@
 
 | Indexed resources | Sigma rule files | Resource families |
 | ---: | ---: | ---: |
-| 66 | 46 | 8 |
+| 73 | 46 | 11 |
 
 | Resource family | Files |
 | --- | ---: |
 | AI detection & assessment | 7 |
+| Agentic SOC detection | 1 |
 | Case studies | 2 |
 | Correlation & rule guidance | 4 |
-| Governance | 1 |
+| Detection assurance | 4 |
+| Governance | 2 |
+| OT/ICS detection | 1 |
 | Platform detections | 2 |
 | Sigma rules | 46 |
 | Telemetry confidence | 1 |
