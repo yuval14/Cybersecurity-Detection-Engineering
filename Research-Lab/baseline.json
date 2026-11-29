@@ -1,0 +1,332 @@
+{
+  "source_run": 46323815533,
+  "source_commit": "9971a4dab5f46f429a264673de8b240e782aeef2",
+  "upstream_commit": "01037cbd7433f6adae3bb4c7ff3717fcc20ef2b1",
+  "source": "DCC console output",
+  "parsed": 46,
+  "candidate_mapped": 37,
+  "rows": [
+    {
+      "file": "adaptive_directory_discovery_after_http_denials.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "unscored (cs-user-agent; status)"
+    },
+    {
+      "file": "adaptive_password_spray_strategy.yml",
+      "matched_fields": 0,
+      "fields": 1,
+      "implementation_matches": 0,
+      "score": "unscored (outcome)"
+    },
+    {
+      "file": "adaptive_protocol_switch_after_remote_access_failure.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 1,
+      "score": "Robustness: 3, Precision: 2"
+    },
+    {
+      "file": "agent_trace_or_prompt_artifact_creation.yml",
+      "matched_fields": 2,
+      "fields": 2,
+      "implementation_matches": 9,
+      "score": "Robustness: 3, Precision: 3"
+    },
+    {
+      "file": "ai_agent_invalid_credential_retry_loop.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "unscored (outcome; process.command_line; reason)"
+    },
+    {
+      "file": "ai_agent_model_proxy_connection.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "unscored (destinationhostname; image)"
+    },
+    {
+      "file": "ai_agent_spawns_multiple_network_tools.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "ai_client_following_host_discovery.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "ai_client_spawns_script_interpreter.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 1"
+    },
+    {
+      "file": "ai_linked_process_modifies_agent_policy_or_memory.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 3"
+    },
+    {
+      "file": "ai_orchestrated_multi_stage_attack_correlation.yml",
+      "matched_fields": 0,
+      "fields": 0,
+      "implementation_matches": 0,
+      "score": "unscored"
+    },
+    {
+      "file": "ai_share_link_followed_by_shell.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 10,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "android_ai_agent_accessibility_command_loop.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "unscored (destination.domain; event.action)"
+    },
+    {
+      "file": "automated_premium_llm_account_registration.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 2,
+      "score": "unscored (commandline; image)"
+    },
+    {
+      "file": "distributed_target_specific_authentication_variation.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "unscored (event.outcome; source.ip)"
+    },
+    {
+      "file": "edr_aware_tool_switching.yml",
+      "matched_fields": 1,
+      "fields": 1,
+      "implementation_matches": 4,
+      "score": "Robustness: 1, Precision: 1"
+    },
+    {
+      "file": "fofa_query_followed_by_python_scanner.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 7,
+      "score": "unscored (commandline; image)"
+    },
+    {
+      "file": "frequent_ai_api_key_rotation_or_pooling.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "unscored"
+    },
+    {
+      "file": "generated_script_execution_from_temporary_directory.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "github_poc_clone_followed_by_execution.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 4,
+      "score": "unscored (commandline; image)"
+    },
+    {
+      "file": "gtig_runtime_ai_malware_correlation.yml",
+      "matched_fields": 0,
+      "fields": 0,
+      "implementation_matches": 0,
+      "score": "unscored"
+    },
+    {
+      "file": "high_variation_phishing_from_shared_infrastructure.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "unscored (email.attachments.file.extension; email.direction; url.original)"
+    },
+    {
+      "file": "honestcue_llm_csharp_runtime_compilation.yml",
+      "matched_fields": 5,
+      "fields": 5,
+      "implementation_matches": 2,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "local_model_download_after_suspicious_execution.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 8,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "local_model_runtime_from_suspicious_parent.yml",
+      "matched_fields": 2,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 1"
+    },
+    {
+      "file": "malicious_ai_agent_skill_executes_shell.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 3,
+      "score": "unscored (commandline; image; parentcommandline)"
+    },
+    {
+      "file": "mfa_fatigue_with_variable_cadence.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "unscored (authentication_method; outcome)"
+    },
+    {
+      "file": "multi_provider_llm_relay_service.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 1,
+      "score": "unscored (commandline; image)"
+    },
+    {
+      "file": "new_domain_baas_credential_collection.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 0,
+      "score": "unscored (request_body; url)"
+    },
+    {
+      "file": "permissive_ai_agent_execution_configuration.yml",
+      "matched_fields": 0,
+      "fields": 1,
+      "implementation_matches": 2,
+      "score": "unscored (commandline)"
+    },
+    {
+      "file": "promptflux_thinking_robot_log_creation.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 3"
+    },
+    {
+      "file": "promptflux_vbscript_gemini_self_modification.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 2,
+      "score": "Robustness: 1, Precision: 3"
+    },
+    {
+      "file": "promptflux_vbscript_spread_to_removable_and_network_drives.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 8,
+      "score": "Robustness: 1, Precision: 3"
+    },
+    {
+      "file": "promptlock_llm_generated_lua_execution.yml",
+      "matched_fields": 4,
+      "fields": 4,
+      "implementation_matches": 1,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "promptsteal_huggingface_api_command_execution.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 10,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "promptsteal_programdata_info_collection.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 8,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "python_http_server_from_home_directory.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 6,
+      "score": "unscored (commandline; currentdirectory; image)"
+    },
+    {
+      "file": "quietvault_ai_cli_secret_search_github_exfiltration.yml",
+      "matched_fields": 5,
+      "fields": 5,
+      "implementation_matches": 1,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "rapid_web_payload_variation_after_errors.yml",
+      "matched_fields": 0,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "unscored (cs-method; cs-uri-query; sc-status)"
+    },
+    {
+      "file": "repeated_agent_tool_execution_loop.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 0,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "semantic_sensitive_file_discovery.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 4,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "suspicious_ai_api_key_access.yml",
+      "matched_fields": 3,
+      "fields": 3,
+      "implementation_matches": 1,
+      "score": "Robustness: 1, Precision: 2"
+    },
+    {
+      "file": "suspicious_process_connection_to_ai_model_service.yml",
+      "matched_fields": 2,
+      "fields": 2,
+      "implementation_matches": 3,
+      "score": "Robustness: 1, Precision: 3"
+    },
+    {
+      "file": "telegram_controlled_agent_spawns_shell.yml",
+      "matched_fields": 0,
+      "fields": 2,
+      "implementation_matches": 3,
+      "score": "unscored (image; parentcommandline)"
+    },
+    {
+      "file": "unit42_autonomous_scan_download_exploit_correlation.yml",
+      "matched_fields": 0,
+      "fields": 0,
+      "implementation_matches": 0,
+      "score": "unscored"
+    },
+    {
+      "file": "victim_data_sent_to_ai_service.yml",
+      "matched_fields": 2,
+      "fields": 2,
+      "implementation_matches": 15,
+      "score": "Robustness: 1, Precision: 3"
+    }
+  ]
+}
