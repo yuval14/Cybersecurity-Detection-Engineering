@@ -71,7 +71,7 @@ jobs:
           python-version: '3.12'
       - name: Install official calculator dependencies
         working-directory: stp/DCC
-        run: python -m pip install -r requirements.txt
+        run: python -m pip install PyYAML==6.0.2 openpyxl==3.1.5
       - name: Run official Detection Coverage Calculator
         working-directory: stp/DCC
         run: |
