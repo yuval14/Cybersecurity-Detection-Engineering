@@ -23,6 +23,9 @@ def shingles(text):
 
 def sections(text):
     for block in re.split(r'\n(?=#{1,4} )', text):
+        heading = block.splitlines()[0] if block.splitlines() else ""
+        if re.match(r"^#{1,4}\s+(?:APA\s*7\s+|Key\s+|Selected\s+|Primary\s+)?(?:References|Sources|Bibliography)\b", heading, re.I):
+            continue  # Shared bibliographic citations are not substantive duplication.
         if len(tokens(block)) >= 80:
             yield block.splitlines()[0][:120], shingles(block)
 
@@ -77,7 +80,7 @@ def main():
                 pairs.append((containment,shared,a,ha,b,hb))
     lines = ["# Cross-repository documentation audit","",
              "Heuristic lexical overlap only; not semantic equivalence or proof of duplication.",
-             "Repeated citations, standard terminology and navigation may be legitimate.",
+             "Bibliography sections are excluded from similarity scoring; other shared terminology may be legitimate.",
              "No automatic content changes are made.","",
              f"Markdown documents: {len(docs[NAMES[0]])} detection, {len(docs[NAMES[1]])} AI Shield.",
              f"Missing link targets: {len(errors)}; review candidates: {len(pairs)}; branch warnings: {len(warnings)}.",
