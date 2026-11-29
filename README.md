@@ -23,6 +23,18 @@
 
 Counts reflect the file inventory at the portal release, excluding the root README and license. They do not represent tested coverage or production readiness. The explorer supports search, filtering, card and table views, and CSV/JSON metadata export. It attempts to load the current repository inventory and falls back to a bundled snapshot.
 
+## Detection assurance and engineering resources
+
+- [Continuous Detection Assurance](Detection-Assurance/README.md)
+- [Coverage engineering and Summiting the Pyramid](Detection-Assurance/Coverage-Engineering.md)
+- [Detection-as-Code, validation and benchmarking](Detection-Assurance/Detection-as-Code-and-Validation.md)
+- [Detection health and drift](Detection-Assurance/Detection-Health-and-Drift.md)
+- [Agentic SOC and protocol detection](Agentic-SOC-Detection/README.md)
+- [OT/ICS detection](OT-ICS-Detection/README.md)
+- [Cross-repository content ownership](CONTENT-OWNERSHIP.md)
+
+AI security architecture, preventive controls and agent threat taxonomies are maintained in [AI Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield).
+
 ## About
 
 A practical, threat-informed repository for designing, validating, governing, and maintaining cybersecurity detections across their full lifecycle. It brings together detection engineering frameworks, Sigma rules, correlation logic, threat-hunting methodologies, log-source confidence assessment, and AI-enabled approaches for identifying conventional, AI-assisted, agentic, and autonomous adversary activity.
