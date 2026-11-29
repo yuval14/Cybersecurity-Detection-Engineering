@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the version consulted."
+title: "Cybersecurity Detection Engineering"
+authors:
+  - family-names: Sinay
+    given-names: Yuval
+    orcid: "https://orcid.org/0000-0002-0781-1338"
+repository-code: "https://github.com/yuval14/Cybersecurity-Detection-Engineering"
+url: "https://github.com/yuval14/Cybersecurity-Detection-Engineering"
+abstract: "Threat-informed detection engineering and hunting"
