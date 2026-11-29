@@ -16,3 +16,9 @@ Maintain one authoritative location for each substantive topic. Links and brief 
 | OT/ICS detection | [OT/ICS detection](OT-ICS-Detection/README.md) |
 
 External standards remain authoritative for their own definitions. Before adding a resource, search both repositories, identify the owner, update the canonical file and add a link elsewhere. Never claim that a proposed detection has been validated unless test evidence is available.
+
+## Automated governance
+
+The [quality workflow](.github/workflows/quality.yml) checks both repositories on Detection Engineering pushes and pull requests, on Mondays at 05:23 UTC, and on manual dispatch. The cross-repository audit checks inline Markdown link targets and flags substantial English lexical overlap between sections. It cannot establish semantic equivalence, verify every anchor or external URL, or determine canonical ownership automatically. Review candidates manually against the ownership table; do not delete material based solely on a score. Reports are available in the workflow artifacts.
+
+The Sigma baseline checker validates YAML structure, duplicate keys, UUIDs, and basic metadata. Passing these checks does not imply Sigma specification compliance, backend compatibility, or detection effectiveness.
