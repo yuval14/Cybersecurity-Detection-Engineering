@@ -20,7 +20,7 @@ except Exception as e:
 for p,d in docs:
     row={"path":str(p.relative_to(ROOT)),"id":d.get("id"),"title":d.get("title"),"parse":"not run","attack_tags":[],"strategy_candidates":[],"functional_validation":"not tested","stp_assessment":"not run"}
     try:
-        SigmaCollection.from_dicts([d],resolve_references=False)
+        SigmaCollection.from_dicts([d for _,d in docs] if "correlation" in d else [d])
         row["parse"]="passed"
     except Exception as e:
         row["parse"]="failed"
