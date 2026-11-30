@@ -4,6 +4,17 @@
 
 [Open interactive explorer (GitHub Pages, when enabled)](https://yuval14.github.io/Cybersecurity-Detection-Engineering/) · [Responsible use](RESPONSIBLE-USE.md) · [AIDAF](AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/README.md)
 
+
+## Interactive research portals
+
+| Portal | Canonical content |
+| --- | --- |
+| [Books and references](https://yuval14.github.io/Cybersecurity-Detection-Engineering/books.html) | [Bibliography](Books-and-References/README.md) |
+| [Research sources](https://yuval14.github.io/Cybersecurity-Detection-Engineering/sources.html) | [Source directory](Research-Lab/DATASETS.md) |
+| [Detection Quality Observatory](https://yuval14.github.io/Cybersecurity-Detection-Engineering/quality.html) | [Research baseline](Research-Lab/baseline.json) |
+
+All portals read their canonical source files directly; no separate editable data catalog is maintained. GitHub Pages must be enabled for public access.
+
 ## Research at a glance
 
 | Indexed resources | Sigma rule files | Resource families |

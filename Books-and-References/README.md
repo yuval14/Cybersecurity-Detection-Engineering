@@ -1,5 +1,7 @@
 # Detection Engineering Books and References
 
+[Open interactive bibliography](https://yuval14.github.io/Cybersecurity-Detection-Engineering/books.html)
+
 A curated bibliography of professional literature. This is the canonical bibliography for detection engineering; AI security and cyber attribution literature remain in their respective repositories. Descriptions are based on publisher metadata, not a full-text review.
 
 | Book | Author | Year | Publisher | ISBN / edition identifier | Primary focus | Legal access |

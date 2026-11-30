@@ -1,5 +1,7 @@
 # Detection validation datasets
 
+[Open interactive source directory](https://yuval14.github.io/Cybersecurity-Detection-Engineering/sources.html)
+
 This catalog owns detection evaluation references only. For attribution research datasets see [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/tree/main/Research-Data). Do not copy external datasets or their metadata catalogs.
 
 | Dataset | Origin | Intended use | Limitation |

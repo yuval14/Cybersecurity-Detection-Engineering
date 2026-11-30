@@ -1,5 +1,7 @@
 # Detection Engineering Research Lab
 
+[Open quality observatory](https://yuval14.github.io/Cybersecurity-Detection-Engineering/quality.html) · [Browse research sources](https://yuval14.github.io/Cybersecurity-Detection-Engineering/sources.html)
+
 Canonical research location for empirical detection validation, DCC evidence, portability and reproducibility. AI threat taxonomies and agent control evaluation stay in [AI Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield); attribution datasets stay in [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution). See [content ownership](../CONTENT-OWNERSHIP.md) and [detection assurance](../Detection-Assurance/README.md).
 
 ## Verified DCC baseline
