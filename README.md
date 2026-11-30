@@ -28,6 +28,8 @@ Counts reflect the file inventory at the portal release, excluding the root READ
 
 ## Detection assurance and engineering resources
 
+- [Detection Engineering Books and References](Books-and-References/README.md)
+
 - [Continuous Detection Assurance](Detection-Assurance/README.md)
 - [Coverage engineering and Summiting the Pyramid](Detection-Assurance/Coverage-Engineering.md)
 - [Detection-as-Code, validation and benchmarking](Detection-Assurance/Detection-as-Code-and-Validation.md)
