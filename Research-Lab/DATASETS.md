@@ -26,3 +26,58 @@ The supplied workbook identifies itself as "Rulehound MITRE ATT&CK Detection Rul
 
 **Disclaimer:** The resource is provided by an independent third party and is referenced for informational and research purposes only, as available and without endorsement. The repository author and maintainers assume no responsibility for its accuracy, completeness, currency, availability, licensing, mappings, detection effectiveness or consequences of reliance, to the extent permitted by applicable law. Verify individual records against official rule repositories and the relevant ATT&CK version before research or operational use. Rights remain with the respective owners; the repository license does not extend to third-party content. No permission to redistribute the supplied workbook or underlying rules is asserted. The live source and Excel export are linked rather than copied, preserving one external source of record.
 
+## External detection rule source directory
+
+These 29 additional references are discovery and provenance sources, not independent labeled telemetry datasets. Rulehound is documented separately above. Counts from aggregators are deliberately not repeated because they are mutable and overlap. The following entries are candidate references from the source survey; exact licenses, availability, update timestamps, API entitlements and export behavior have not been independently verified. A public link does not establish permission to redistribute.
+
+### Aggregated detection catalogs
+
+| Source | Publisher or origin | Rule format / scope | Access or export route |
+| --- | --- | --- | --- |
+| [Detections.org](https://detections.org/) | Independent aggregator | Multiple rule formats | [Source index](https://detections.org/sources/); API/export not confirmed |
+| [Detection Explorer](https://detectionexplorer.io/) | Independent open-source project | Multiple detection formats | [Source code](https://github.com/InfoSecJay/threat-detection-explorer); [API documentation](https://detectionexplorer.io/api/docs) |
+| [Cross-Platform SIEM/EDR Detection Library](https://wahidhendrawan.github.io/Detection-Rules/) | Community project | Multi-platform | Web catalog; export not confirmed |
+| [Sigma Rule Browser](https://sigma.controlassurance.com/) | Independent browser | Sigma | Web catalog; API/export not confirmed |
+
+### Curated detection resource lists
+
+| Source | Publisher or origin | Rule format / scope | Access or export route |
+| --- | --- | --- | --- |
+| [Awesome Detection Rules - DOGESEC](https://github.com/muchdogesec/awesome_detection_rules) | Community curated list | Multiple | Repository links |
+| [Awesome Detection Rules - Jatrost](https://github.com/jatrost/awesome-detection-rules) | Community curated list | Multiple | Repository links |
+| [Awesome Detection Engineering](https://github.com/nasbench/Awesome-Detection-Engineering) | Community curated list | Multiple | Repository links |
+| [Awesome Threat Detection](https://github.com/0x4D31/awesome-threat-detection) | Community curated list | Multiple | Repository links |
+| [Threat Detection Engineering Reference](https://github.com/erickatwork/threat-detection-engineering-reference) | Community curated reference | Multiple | Repository links |
+| [Malware Mulligan](https://malwaremulligan.com/detections/) | Independent conversion catalog | Sigma and SIEM queries | Web interface; conversion fidelity not verified |
+| [Recorded Future Detection Rules API](https://docs.recordedfuture.com/reference/detection-rules-search) | Commercial provider | YARA, Sigma, Snort | API; entitlement and terms apply |
+
+### Primary detection rule repositories
+
+| Source | Publisher or origin | Rule format / scope | Access or export route |
+| --- | --- | --- | --- |
+| [SigmaHQ](https://github.com/SigmaHQ/sigma) | SigmaHQ | Sigma | Git repository |
+| [Elastic Detection Rules](https://github.com/elastic/detection-rules) | Elastic | EQL, KQL, Lucene | Git repository |
+| [Elastic Protections Artifacts](https://github.com/elastic/protections-artifacts) | Elastic | YARA and behavioral rules | Git repository |
+| [Splunk Security Content](https://github.com/splunk/security_content) | Splunk | SPL | Git repository |
+| [Microsoft Sentinel](https://github.com/Azure/Azure-Sentinel) | Microsoft | KQL | Git repository |
+| [Google SecOps Detection Rules](https://github.com/chronicle/detection-rules) | Google | YARA-L | Git repository |
+| [Panther Analysis](https://github.com/panther-labs/panther-analysis) | Panther Labs | Python and rule metadata | Git repository |
+| [Anvilogic Armory](https://github.com/anvilogic-forge/armory) | Anvilogic Forge | Detection analytics | Git repository |
+| [Sublime Rules](https://github.com/sublime-security/sublime-rules) | Sublime Security | MQL | Git repository |
+| [Falco Rules](https://github.com/falcosecurity/rules) | Falco project | Runtime rules | Git repository |
+| [Wazuh Ruleset](https://github.com/wazuh/wazuh/tree/master/ruleset) | Wazuh | XML | Git repository |
+| [Emerging Threats Open](https://rules.emergingthreatspro.com/open/) | Emerging Threats | Network IDS signatures | Rule distribution site |
+| [Nextron Signature Base](https://github.com/Neo23x0/signature-base) | Nextron Systems project | YARA | Git repository |
+| [ReversingLabs YARA Rules](https://github.com/reversinglabs/reversinglabs-yara-rules) | ReversingLabs | YARA | Git repository |
+| [The DFIR Report Sigma Rules](https://github.com/The-DFIR-Report/Sigma-Rules) | The DFIR Report | Sigma | Git repository |
+| [MITRE Cyber Analytics Repository](https://car.mitre.org/) | MITRE | Cyber analytics | Web catalog |
+| [MITRE CTID Cloud Analytics](https://github.com/center-for-threat-informed-defense/cloud-analytics) | MITRE CTID | Cloud analytics | Git repository |
+| [Chainguard osquery Defense Kit](https://github.com/chainguard-dev/osquery-defense-kit) | Chainguard | osquery | Git repository |
+
+### Verification and research use
+
+For each candidate rule, resolve the original publisher, stable identifier, source path and commit or release. Record retrieval date, content hash, applicable license, parser version, and the ATT&CK release. Validate extracted metadata against the original rule and distinguish publisher-provided mappings from researcher-inferred mappings. Compare normalized semantics only where the rule formats and telemetry are comparable. Treat missing or inaccessible records as unknown; do not infer detection effectiveness from rule counts. Refer to [coverage engineering](../Detection-Assurance/Coverage-Engineering.md) and [validation](../Detection-Assurance/Detection-as-Code-and-Validation.md) for the canonical evaluation methods.
+
+### Third-party disclaimer
+
+All external sources in this directory are supplied by third parties and linked for information and research only, without endorsement or warranty. To the extent permitted by applicable law, the repository author and maintainers assume no responsibility for accuracy, completeness, currency, availability, licensing, mappings, detection effectiveness or consequences of reliance. Verify source records, access terms and rights before research, operational use or redistribution. Rights remain with their respective owners; this repository's license does not cover external materials. No third-party rule files or catalogs are copied here.
