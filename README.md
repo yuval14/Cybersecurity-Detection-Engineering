@@ -19,7 +19,7 @@ All portals read their canonical source files directly; no separate editable dat
 
 | Indexed resources | Sigma rule files | Resource families |
 | ---: | ---: | ---: |
-| 73 | 46 | 11 |
+| 78 | 46 | 11 |
 
 | Resource family | Files |
 | --- | ---: |
@@ -28,14 +28,14 @@ All portals read their canonical source files directly; no separate editable dat
 | Case studies | 2 |
 | Correlation & rule guidance | 4 |
 | Detection assurance | 4 |
-| Governance | 2 |
+| Governance | 7 |
 | OT/ICS detection | 1 |
 | Platform detections | 2 |
 | Sigma rules | 46 |
 | Telemetry confidence | 1 |
 | Threat hunting | 3 |
 
-Counts reflect the file inventory at the portal release, excluding the root README and license. They do not represent tested coverage or production readiness. The explorer supports search, filtering, card and table views, and CSV/JSON metadata export. It attempts to load the current repository inventory and falls back to a bundled snapshot.
+Counts reflect the file inventory snapshot on December 1, 2026, excluding the root README and license. They do not represent tested coverage or production readiness. The explorer supports search, filtering, card and table views, and CSV/JSON metadata export. It attempts to load the current repository inventory and falls back to a bundled snapshot.
 
 ## Detection assurance and engineering resources
 
