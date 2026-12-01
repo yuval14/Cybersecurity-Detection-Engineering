@@ -14,6 +14,16 @@ This catalog owns detection evaluation references only. For attribution research
 
 External resources are links, not claims that the datasets have been downloaded, licensed for redistribution, or validated against the existing rules. Record version, access terms, schema mapping, partition, labels and source hash before experimental use.
 
+## Telemetry coverage and detection prerequisites
+
+| Resource | Origin | Intended use | Limitation |
+| --- | --- | --- | --- |
+| [EDR Telemetry Project](https://www.edr-telemetry.com/) | Third-party community-maintained capability comparison; continuously updated | Identify candidate endpoint telemetry prerequisites for ATT&CK-aligned analytics, compare collection coverage and plan local validation | Capability ratings do not establish actual event collection, field completeness, detection effectiveness or prevention; verify product version, OS, configuration and pipeline health. Pending responses are unknown. |
+
+Use the [upstream repository](https://github.com/tsale/EDR-Telemetry) and its [FAQ](https://www.edr-telemetry.com/faq) to interpret the comparison. Record the retrieval date, relevant product version, required events and fields, local collection tests, schema mapping, retention and ingestion health. Validate each detection against actual positive and negative test events before claiming coverage. This external capability reference is not a labeled event dataset or ground truth. The source is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); only links and original research guidance are included here, not copied comparison data. No endorsement or warranty is implied.
+
+For attribution-specific interpretation of evidence absence, see [evidence observability assessment](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Source-and-Evidence-Evaluation.md#telemetry-coverage-and-evidence-observability).
+
 ## Third-party detection rule discovery catalog - Rulehound
 
 | Resource | Access |
