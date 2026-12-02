@@ -15,6 +15,13 @@ Maintain one authoritative location for each substantive topic. Links and brief 
 | Operational SOC / MCP detection crosswalk | [Agentic SOC detection](Agentic-SOC-Detection/README.md) |
 | OT/ICS detection | [OT/ICS detection](OT-ICS-Detection/README.md) |
 
+| Published hunting methodology directory | [Detection Engineering](Threat-Hunting-Frameworks/README.md) |
+| Machine learning for threat hunting | [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/blob/main/Threat-Hunting/Threat-Hunting-Machine-Learning-Algorithms.md) |
+| Structured analytic techniques | [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Investigation-Techniques.md) |
+| Source and evidence evaluation | [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Source-and-Evidence-Evaluation.md) |
+| CTI and attribution analytical frameworks | [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Intro-to-Cyber-Threat-Intelligence.md) and [frameworks](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Cyber-Attribution-Frameworks.md) |
+| Attribution research datasets | [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution/blob/main/Research-Data/README.md) |
+
 External standards remain authoritative for their own definitions. Before adding a resource, search both repositories, identify the owner, update the canonical file and add a link elsewhere. Never claim that a proposed detection has been validated unless test evidence is available.
 
 ## Automated governance
