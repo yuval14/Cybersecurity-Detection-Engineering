@@ -108,6 +108,10 @@ Each detection rule should document:
 
 ## 📚 Detection Engineering Resources
 
+- [Threat Hunting Frameworks - published methodologies and cross-references](Threat-Hunting-Frameworks/README.md)
+- [TaHiTI Threat Hunting Methodology](Threat-Hunting-Frameworks/TaHiTI-Threat-Hunting-Methodology.md)
+- [MITRE TTP-Based Hunting](Threat-Hunting-Frameworks/MITRE-TTP-Based-Hunting.md)
+
 - [Confidence Scoring for Log Sources](./Log-Source-Confidence-Scoring/README.md)
 - [AIDAF - Adversarial AI Detection and Assessment Framework](./AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/README.md)
 - [Offensive Cyber Agent Detection-in-Depth](./AIDAF-Adversarial-AI-Detection-and-Assessment-Framework/Offensive-Cyber-Agent-Detection-in-Depth.md)
