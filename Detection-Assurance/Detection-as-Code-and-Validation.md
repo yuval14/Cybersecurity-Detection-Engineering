@@ -26,3 +26,11 @@ For graph-based detection, define typed entities and timestamped edges; validate
 SigmaHQ. (2025). *Sigma rules specification (2.1.0).* https://sigmahq.io/sigma-specification/specification/sigma-rules-specification.html
 
 SigmaHQ. (2025). *Sigma correlation rules specification (2.1.0).* https://sigmahq.io/sigma-specification/specification/sigma-correlation-rules-specification.html
+
+## Adversarial Detection Engineering (ADE)
+
+The external [ADE Framework](https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework), authored by Nikolas Bielski and maintained with Daniel Koifman, classifies detection logic bugs that can cause false negatives. Its published taxonomy contains four categories and 17 subcategories as retrieved on December 3, 2026. ADE is distinct from the ADEF lifecycle referenced above.
+
+Use the upstream [taxonomy](https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework/blob/main/docs/taxonomy/overview.md) and [Bug Likelihood Test](https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework/blob/main/docs/guides/bug-likelihood-test.md) as references for semantic review and validation. The [official website](https://adeframework.org/) provides additional navigation. For implications of detection gaps for attribution evidence, see [Source and Evidence Evaluation](https://github.com/yuval14/Cyber-Attribution/blob/main/Frameworks/Source-and-Evidence-Evaluation.md).
+
+Bielski, N. (n.d.). *Adversarial Detection Engineering (ADE) Framework*. GitHub. Retrieved December 3, 2026, from https://github.com/Adversarial-Detection-Engineering/Adversarial-Detection-Engineering-Framework
