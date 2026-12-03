@@ -13,3 +13,7 @@ This directory is the canonical operational reference for detection coverage, va
 | OT/ICS | [ICS detection](../OT-ICS-Detection/README.md) |
 
 These are proposed engineering practices, not an independently validated standard or evidence of production coverage. Existing rules retain their own status and validation requirements.
+
+## External detection logic reference
+
+- [Adversarial Detection Engineering (ADE)](Detection-as-Code-and-Validation.md#adversarial-detection-engineering-ade) - published taxonomy of detection logic bugs and false-negative risks.
