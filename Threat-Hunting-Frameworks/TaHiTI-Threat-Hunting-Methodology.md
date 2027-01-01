@@ -16,7 +16,7 @@ Refinement and execution are iterative. The publisher also provides MaGMa for th
 
 ## Publisher references
 
-FI-ISAC NL. (2018, December 17). *TaHiTI threat hunting methodology* (Version 1.0). https://www.nvb.nl/media/rygbrwew/def-tahiti-threat-hunting-methodology.pdf
+FI-ISAC NL. (2018, December 17). *TaHiTI threat hunting methodology* (Version 1.0). https://www.betaalvereniging.nl/wp-content/uploads/2026/03/DEF-TaHiTI-Threat-Hunting-Methodology.pdf
 
 FI-ISAC NL. (2026). *TaHiTI threat hunting methodology* (Version 2.0). https://www.nvb.nl/media/vw3iwzhb/tahiti-threat-hunting-methodology_v20.pdf
 
