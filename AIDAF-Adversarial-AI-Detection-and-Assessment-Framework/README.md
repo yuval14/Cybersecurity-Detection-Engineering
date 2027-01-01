@@ -4,6 +4,15 @@ AIDAF provides a structured method for detecting, assessing, and reporting adver
 
 The framework is designed for cases in which an attacker may use AI externally, internally, or across a hybrid attack workflow. It does not assume that defenders can directly observe the adversary's model, prompts, agent configuration, or supporting infrastructure.
 
+## Supporting documentation
+
+- [Framework alignment](Framework-Alignment.md)
+- [Sigma rule library and implementation notes](sigma/README.md)
+- [Detection tracks](sigma/DETECTION-TRACKS.md)
+- [Correlation guidance](sigma/CORRELATION.md)
+- [Correlation catalog](sigma/AI-ATTACK-CORRELATION-CATALOG.md)
+- [AI-enabled attack case studies](case-studies/README.md)
+
 ## Purpose
 
 AIDAF helps SOC, DFIR, threat-hunting, detection-engineering, and CTI teams answer five questions:
