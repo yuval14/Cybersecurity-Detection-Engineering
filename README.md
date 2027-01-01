@@ -10,7 +10,7 @@
 | Portal | Canonical content |
 | --- | --- |
 | [Books and references](https://yuval14.github.io/Cybersecurity-Detection-Engineering/books.html) | [Bibliography](Books-and-References/README.md) |
-| [Research sources](https://yuval14.github.io/Cybersecurity-Detection-Engineering/sources.html) | [Source directory](Research-Lab/DATASETS.md) |
+| [Research sources](https://yuval14.github.io/Cybersecurity-Detection-Engineering/sources.html) | [Research Lab](Research-Lab/README.md) and [source directory](Research-Lab/DATASETS.md) |
 | [Detection Quality Observatory](https://yuval14.github.io/Cybersecurity-Detection-Engineering/quality.html) | [Research baseline](Research-Lab/baseline.json) |
 
 All portals read their canonical source files directly; no separate editable data catalog is maintained. GitHub Pages must be enabled for public access.
