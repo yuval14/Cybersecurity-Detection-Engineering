@@ -241,6 +241,10 @@ Please:
 
 **Open, shareable detection logic strengthens collective defense - GPL ensures it stays that way.**
 
+## December 2026 research update
+
+- [Telemetry graphs and agent incident investigation](Detection-Assurance/December-2026-Telemetry-Graphs-and-Agent-Investigation.md) - Cyber Kill Web and METR investigation notes, with defensive evaluation criteria and limitations.
+
 ## Related research repositories
 
 - [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
